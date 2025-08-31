@@ -1,0 +1,16 @@
+# R包依赖列表
+# 请使用以下命令安装所需包：
+# install.packages(c("ggplot2", "dplyr", "tidyr", "readr", "cluster", "factoextra", "ggrepel", "RColorBrewer", "corrplot", "pheatmap"))
+
+ggplot2>=3.4.0
+dplyr>=1.1.0
+tidyr>=1.3.0
+readr>=2.1.0
+cluster>=2.1.0
+factoextra>=1.0.7
+ggrepel>=0.9.0
+RColorBrewer>=1.1.3
+corrplot>=0.92
+pheatmap>=1.0.12
+adegenet>=2.1.0
+poppr>=2.9.0
